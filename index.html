@@ -724,13 +724,13 @@ section, main, footer{position:relative; z-index:1;}
         </div>
 
         <div class="proj-card reveal tilt">
-          <h3>LLM Evaluation — MSc Thesis</h3>
-          <p>An evaluation framework comparing GPT-2 and Mistral on 1,954 real-world IT support questions, using semantic and human assessment.</p>
-          <div class="proj-result"><i class="fa-solid fa-chart-line"></i> 50% semantic alignment, 4.0/5 human score</div>
-          <div class="proj-tags"><span>Hugging Face</span><span>Sentence-BERT</span><span>Python</span></div>
+          <div class="proj-result" style="margin-bottom:10px;">MSc AI Research · May 2025</div>
+          <h3>AI-Powered IT Ticket Resolution</h3>
+          <p>Research framework comparing GPT-2 and Mistral on 1,954 technical queries across 35 IT categories.</p>
+          <div class="proj-result"><i class="fa-solid fa-chart-line"></i> Mistral: 50% semantic similarity · 4.0/5 human correctness</div>
+          <div class="proj-tags"><span>Python</span><span>FastAPI</span><span>Sentence-BERT</span><span>GPT-2</span><span>Mistral</span></div>
           <div class="proj-actions">
-            <button class="btn ghost" data-modal="thesis">View Details</button>
-            <a class="btn ghost" href="https://github.com/PriyankaT2708/IT_TICKET_RESOLUTION" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repo</a>
+            <button type="button" class="btn primary" data-modal="thesis">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
           </div>
         </div>
 
@@ -972,11 +972,12 @@ const projectData = {
     tech: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'JUnit 5']
   },
   thesis: {
-    title: 'Dynamic Adaptation of LLMs for IT Ticket Resolution',
-    desc: 'MSc thesis at Munster Technological University (May 2025) — a multi-metric evaluation framework benchmarking GPT-2 against Mistral on 1,954 real-world IT support questions.',
-    contributions: ['Created a multi-metric LLM evaluation framework', 'Used Sentence-BERT for semantic similarity measurement', 'Applied statistical significance testing to compare model performance', 'Evaluated model answers using automated metrics and human assessment'],
-    result: 'Achieved ~50% semantic alignment and an average human correctness score of 4.0 / 5.',
-    tech: ['Python', 'Hugging Face Transformers', 'Sentence-BERT', 'Scikit-learn']
+    title: 'AI-Powered IT Ticket Resolution',
+    desc: 'MSc Artificial Intelligence research, Munster Technological University · Completed May 2025. The goal was to assess whether language models can generate accurate, context-aware solutions for technical support queries.',
+    contributions: ['Collected 1,954 Stack Overflow question-and-answer pairs across 35 IT categories using the Stack Exchange API and FastAPI.', 'Generated candidate resolutions with GPT-2 and Mistral and compared them against community reference answers.', 'Evaluated lexical overlap (TF-IDF, Jaccard, LSI), semantic similarity (Sentence-BERT), sentiment alignment (VADER) and human ratings.', 'Analysed results and agreement using paired t-tests and Cohen’s kappa.'],
+    result: 'Mistral achieved 50% mean SBERT similarity versus GPT-2 at 46%, and a human-assessed correctness score of 4.0/5. These are reported thesis findings, not production ticket-resolution rates.',
+    tech: ['Python', 'FastAPI', 'Stack Exchange API', 'GPT-2', 'Mistral 7B', 'Sentence-BERT', 'TF-IDF', 'VADER'],
+    caseStudy: '<h4>Evaluation workflow</h4><p>Collect and clean technical queries → Generate model answers → Compare with reference answers → Evaluate and analyse results.</p><h4>Mean semantic similarity (SBERT)</h4><div style="font-size:13px;margin:12px 0 5px;display:flex;justify-content:space-between"><span>GPT-2</span><strong>46%</strong></div><div style="background:var(--border);height:10px;border-radius:6px;overflow:hidden"><div style="width:46%;height:100%;background:var(--purple)"></div></div><div style="font-size:13px;margin:12px 0 5px;display:flex;justify-content:space-between"><span>Mistral</span><strong>50%</strong></div><div style="background:var(--border);height:10px;border-radius:6px;overflow:hidden;margin-bottom:12px"><div style="width:50%;height:100%;background:var(--cyan)"></div></div><h4>Limitations</h4><p>Public Q&amp;A is a proxy for enterprise support tickets; human validation remains important and semantic similarity does not guarantee technical correctness.</p><div class="proj-actions"><a class="btn ghost" href="https://github.com/PriyankaT2708/IT_TICKET_RESOLUTION" target="_blank" rel="noopener">View Source Code</a><a class="btn ghost" href="https://github.com/PriyankaT2708/IT_TICKET_RESOLUTION/blob/main/Priyanka_Tambe_Project2_259548.pdf" target="_blank" rel="noopener">Read Thesis</a></div>'
   }
 };
 
@@ -995,6 +996,7 @@ document.querySelectorAll('[data-modal]').forEach(btn => {
       <p>${d.result}</p>
       <h4>Technologies</h4>
       <div class="proj-tags">${d.tech.map(t => `<span>${t}</span>`).join('')}</div>
+      ${d.caseStudy || ''}
     `;
     modalBackdrop.classList.add('open');
   });
