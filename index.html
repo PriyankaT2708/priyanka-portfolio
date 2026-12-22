@@ -691,35 +691,13 @@ section, main, footer{position:relative; z-index:1;}
       <div class="proj-grid">
 
         <div class="proj-card reveal tilt">
-          <h3>EUC Asset Management Platform</h3>
-          <p>A Java and Spring Boot microservices platform automating onboarding and offboarding of end-user computing assets for telecom client DTAC.</p>
-          <div class="proj-result"><i class="fa-solid fa-chart-line"></i> Reduced manual processing effort by 45%</div>
-          <div class="proj-tags"><span>Java</span><span>Spring Boot</span><span>JPA</span><span>REST APIs</span></div>
+          <div class="proj-result" style="margin-bottom:10px;">Live Web Project</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive professional website showcasing skills, experience and completed projects.</p>
+          <div class="proj-result">Live on GitHub Pages</div>
+          <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SEO</span></div>
           <div class="proj-actions">
-            <button class="btn ghost" data-modal="euc">View Details</button>
-            <a class="btn ghost" href="https://github.com/PriyankaT2708/java-spring-boot-projects" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repo</a>
-          </div>
-        </div>
-
-        <div class="proj-card reveal tilt">
-          <h3>AIOps &amp; IT Infrastructure Monitoring</h3>
-          <p>A real-time AIOps solution using monitoring data and machine learning to detect anomalies and prevent incidents for telecom client IOH.</p>
-          <div class="proj-result"><i class="fa-solid fa-chart-line"></i> Reduced alert noise 60%, improved uptime 15%</div>
-          <div class="proj-tags"><span>Python</span><span>ScienceLogic</span><span>Scikit-learn</span></div>
-          <div class="proj-actions">
-            <button class="btn ghost" data-modal="aiops">View Details</button>
-            <a class="btn ghost" href="https://github.com/PriyankaT2708/AI_project" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repo</a>
-          </div>
-        </div>
-
-        <div class="proj-card reveal tilt">
-          <h3>IT Support Ticket Management System</h3>
-          <p>A freelance Java/Spring Boot ticketing system with automated assignment, SLA tracking and a knowledge-base recommendation feature.</p>
-          <div class="proj-result"><i class="fa-solid fa-chart-line"></i> Full REST API + role-based access control</div>
-          <div class="proj-tags"><span>Spring Boot</span><span>PostgreSQL</span><span>Docker</span></div>
-          <div class="proj-actions">
-            <button class="btn ghost" data-modal="ticket">View Details</button>
-            <a class="btn ghost" href="#" aria-label="Add your project link"><i class="fa-brands fa-github"></i> Repo</a>
+            <button type="button" class="btn primary" data-modal="web">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
           </div>
         </div>
 
@@ -731,6 +709,50 @@ section, main, footer{position:relative; z-index:1;}
           <div class="proj-tags"><span>Python</span><span>FastAPI</span><span>Sentence-BERT</span><span>GPT-2</span><span>Mistral</span></div>
           <div class="proj-actions">
             <button type="button" class="btn primary" data-modal="thesis">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="proj-card reveal tilt">
+          <div class="proj-result" style="margin-bottom:10px;">Professional Project · Tech Mahindra</div>
+          <h3>EUC Asset Management Platform</h3>
+          <p>An asset management application supporting automated onboarding and offboarding workflows.</p>
+          <div class="proj-result">45% reduction in manual effort</div>
+          <div class="proj-tags"><span>Java</span><span>Spring Boot</span><span>REST APIs</span><span>SQL</span></div>
+          <div class="proj-actions">
+            <button type="button" class="btn primary" data-modal="euc">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="proj-card reveal tilt">
+          <div class="proj-result" style="margin-bottom:10px;">Professional Project · Tech Mahindra</div>
+          <h3>AIOps &amp; IT Infrastructure Monitoring</h3>
+          <p>IT infrastructure monitoring and operational data analysis to improve service reliability.</p>
+          <div class="proj-result">15% improvement in uptime</div>
+          <div class="proj-tags"><span>Python</span><span>ScienceLogic</span><span>Data Analysis</span></div>
+          <div class="proj-actions">
+            <button type="button" class="btn primary" data-modal="aiops">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="proj-card reveal tilt">
+          <div class="proj-result" style="margin-bottom:10px;">Application Project</div>
+          <h3>IT Support Ticket Management Application</h3>
+          <p>Java and Spring Boot application for managing and searching IT support tickets.</p>
+          <div class="proj-result">REST APIs, authentication and validation</div>
+          <div class="proj-tags"><span>Java</span><span>Spring Boot</span><span>SQL</span><span>REST APIs</span></div>
+          <div class="proj-actions">
+            <button type="button" class="btn primary" data-modal="ticket">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="proj-card reveal tilt">
+          <div class="proj-result" style="margin-bottom:10px;">Learning Project · Code Sample</div>
+          <h3>Spring Boot REST Starter</h3>
+          <p>A Java 17 Spring Boot starter repository for learning backend web development.</p>
+          <div class="proj-result">Spring Web and Maven project setup</div>
+          <div class="proj-tags"><span>Java 17</span><span>Spring Boot</span><span>Maven</span></div>
+          <div class="proj-actions">
+            <button type="button" class="btn primary" data-modal="spring">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
           </div>
         </div>
 
@@ -950,26 +972,90 @@ bars.forEach(b => barIo.observe(b));
    PROJECT MODALS
 =================================================== */
 const projectData = {
+  web: {
+    "title": "Personal Portfolio Website",
+    "desc": "A live, responsive personal portfolio presenting professional experience, technical skills, projects and contact information.",
+    "contributions": [
+      "Structured the site using HTML and responsive CSS layouts.",
+      "Added JavaScript project detail pop-ups, navigation and interactive elements.",
+      "Included page metadata and Open Graph tags for search and social sharing, plus a downloadable CV."
+    ],
+    "result": "Published as a live website through GitHub Pages.",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GitHub Pages",
+      "SEO metadata"
+    ],
+    "caseStudy": "<h4>What to explore</h4><p>Responsive layout, project case studies and portfolio navigation. The contact form is a front-end demonstration, not a connected email service.</p><div class=\"proj-actions\"><a class=\"btn ghost\" href=\"https://github.com/PriyankaT2708/priyanka-portfolio\" target=\"_blank\" rel=\"noopener\">View Source Code</a></div>"
+  },
   euc: {
-    title: 'EUC Asset Management Platform',
-    desc: 'A Java and Spring Boot microservices platform that automated the onboarding and offboarding of end-user computing assets for telecom client DTAC.',
-    contributions: ['Designed and developed backend microservices', 'Created and tested REST APIs for asset provisioning workflows', 'Collaborated with stakeholders on system requirements and technical design'],
-    result: 'Reduced manual processing effort by 45% through workflow automation.',
-    tech: ['Java', 'Spring Boot', 'JPA', 'REST APIs', 'Microservices']
+    "title": "EUC Asset Management Platform",
+    "desc": "Professional project at Tech Mahindra supporting end-user computing asset onboarding and offboarding workflows.",
+    "contributions": [
+      "Developed backend functionality using Java and Spring Boot.",
+      "Worked on REST APIs to support asset management workflows.",
+      "Supported automation of manual processing tasks."
+    ],
+    "result": "Reduced manual processing effort by 45%, as reported in my CV.",
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "SQL"
+    ],
+    "caseStudy": "<p>No public source code is linked for this professional project.</p>"
   },
   aiops: {
-    title: 'AIOps & IT Infrastructure Monitoring',
-    desc: 'A real-time AIOps solution that used monitoring data and machine learning models to detect anomalies and prevent incidents for telecom infrastructure client IOH.',
-    contributions: ['Built custom anomaly-detection models', 'Developed alarm-correlation logic to reduce duplicated/irrelevant alerts', 'Improved monitoring signal quality across large operational datasets'],
-    result: 'Reduced alert noise by 60% and improved system uptime by 15%.',
-    tech: ['ScienceLogic', 'Python', 'Machine Learning', 'Scikit-learn']
+    "title": "AIOps & IT Infrastructure Monitoring",
+    "desc": "Professional project at Tech Mahindra focused on infrastructure monitoring, operational data analysis and service reliability.",
+    "contributions": [
+      "Worked with infrastructure monitoring data.",
+      "Supported automation and analysis of operational workflows.",
+      "Contributed to improving system availability."
+    ],
+    "result": "Improved uptime by 15%, as reported in my CV.",
+    "tech": [
+      "Python",
+      "ScienceLogic",
+      "Data Analysis",
+      "Automation"
+    ],
+    "caseStudy": "<p>No public source code is linked for this professional project.</p>"
   },
   ticket: {
-    title: 'IT Support Ticket Management & Resolution System',
-    desc: 'A freelance Java and Spring Boot-based IT support ticketing application, built end to end for a remote engagement.',
-    contributions: ['Built REST APIs for ticket creation, assignment, prioritisation, status tracking and resolution', 'Used Spring Data JPA + PostgreSQL with Spring Security and role-based access control', 'Built a knowledge-base recommendation feature for recurring IT issues', 'Containerised the app and database with Docker and Docker Compose'],
-    result: 'Delivered a fully documented, testable, containerised backend system.',
-    tech: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'JUnit 5']
+    "title": "IT Support Ticket Management Application",
+    "desc": "An application project using Java and Spring Boot to support IT ticket management and resolution workflows.",
+    "contributions": [
+      "Developed REST APIs for ticket management.",
+      "Implemented ticket search, authentication and validation.",
+      "Worked with database-backed ticket records and automation features."
+    ],
+    "result": "Application functionality includes REST APIs, ticket search and authentication.",
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "REST APIs"
+    ],
+    "caseStudy": "<p>No public source code is linked for this application project.</p>"
+  },
+  spring: {
+    "title": "Spring Boot REST Starter",
+    "desc": "A learning repository containing a Java 17 Spring Boot project setup for backend web development.",
+    "contributions": [
+      "Configured Maven dependencies for Spring Web and testing.",
+      "Included Maven wrapper files and Spring Boot project structure."
+    ],
+    "result": "A foundational code sample, not a completed production application.",
+    "tech": [
+      "Java 17",
+      "Spring Boot 3.5.9",
+      "Maven",
+      "Spring Web"
+    ],
+    "caseStudy": "<div class=\"proj-actions\"><a class=\"btn ghost\" href=\"https://github.com/PriyankaT2708/springrest\" target=\"_blank\" rel=\"noopener\">View Source Code</a></div>"
   },
   thesis: {
     title: 'AI-Powered IT Ticket Resolution',
